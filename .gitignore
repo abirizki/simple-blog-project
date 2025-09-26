@@ -1,0 +1,7 @@
+node_modules/
+__pycache__/
+.env
+backend/app/__pycache__/
+backend/app/model_files/
+frontend/dist/
+pgdata/
